@@ -60,7 +60,7 @@ public static class StaticSettings
             lookup.DataSourceOptions(o => o.Paginate(true).PageSize(10));
             lookup.ValueExpr(key);
         });
-        column.HeaderFilter(hf => hf.AllowSearch(true));
+        column.HeaderFilter(hf => hf.Search(s => s.Enabled(true)));
         column.Width(200);
         return column;
     }
